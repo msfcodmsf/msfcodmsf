@@ -22,13 +22,13 @@ I work across the whole product: web apps, mobile apps and the servers behind th
   <tr>
     <td width="50%" valign="top">
       <h3>Backend</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,go,mongodb,sqlite" height="48" alt=""><br>
-      Node.js, Go, MongoDB, SQLite
+      <img src="https://skillicons.dev/icons?i=nodejs,bun,go,mongodb,mysql,sqlite" height="48" alt=""><br>
+      Node.js, Bun, Go, MongoDB, MySQL, SQLite
     </td>
     <td width="50%" valign="top">
       <h3>Games</h3>
-      <img src="https://skillicons.dev/icons?i=unity,unreal" height="48" alt=""><br>
-      Unity, Unreal Engine
+      <img src="https://skillicons.dev/icons?i=unity,unreal,godot,blender" height="48" alt=""><br>
+      Unity, Unreal Engine, Godot, Blender
     </td>
   </tr>
 </table>
