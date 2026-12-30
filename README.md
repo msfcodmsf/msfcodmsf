@@ -1,69 +1,25 @@
-<h1 align="center">Hi 👋, I'm Mustafa Sineci</h1>
-<h3 align="center">Full Stack Web & Mobile Developer | Game Developer</h3>
+# Hi, I'm Mustafa Sineci 👋
 
-<h3 align="center">🌟 About Me</h3>
-<p align="center">
-I am a Web and Mobile Developer with experience in full stack development and game development using Unity and Unreal Engine.<br/>
-I have worked on customer-focused web and mobile projects, delivering them on time and efficiently.<br/>
-I enjoy building cross-platform, interactive, and user-friendly digital experiences using modern technologies.
-</p>
+**Full stack web & mobile developer.** I also build games with Unity and Unreal Engine.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
+I work across the whole product: web apps, mobile apps and the servers behind them.
+Most of my work is for clients and lives in private repositories, so what you see here is only a small part of it.
 
-<a href="https://react.dev/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-</a>
+## Tech
 
-<a href="https://nextjs.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
-</a>
+| Area | Tools |
+| --- | --- |
+| **Web** | React, Next.js, TypeScript, Tailwind CSS |
+| **Mobile** | React Native, Expo |
+| **Backend** | Node.js, Go, MongoDB, SQLite |
+| **Games** | Unity, Unreal Engine |
+| **Workflow** | Git, GitHub, Figma |
 
-<a href="https://reactnative.dev/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React Native" width="40" height="40"/>
-</a>
+## Public work
 
-<a href="https://expo.dev/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/expo/expo-original.svg" alt="Expo" width="40" height="40"/>
-</a>
+- **[Form-Project](https://github.com/msfcodmsf/Form-Project)**: a forum app in Go and SQLite, with posts, comments, likes and Google/GitHub sign-in.
+- **[My_Projects](https://github.com/msfcodmsf/My_Projects)**: a collection of my Go and Java projects.
 
-<a href="https://www.typescriptlang.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-</a>
+## Contact
 
-<a href="https://tailwindcss.com/" target="_blank">
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg"
-       alt="Tailwind CSS" width="40" height="40"/>
-</a>
-
-<a href="https://nodejs.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-</a>
-
-<a href="https://www.mongodb.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-</a>
-
-<a href="https://unity.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="Unity" width="40" height="40"/>
-</a>
-
-<a href="https://www.unrealengine.com/" target="_blank">
-  <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white"
-       alt="Unreal Engine"/>
-</a>
-
-
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-</a>
-
-<a href="https://github.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-</a>
-
-<a href="https://www.figma.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" width="40" height="40"/>
-</a>
-
-</p>
+[mustafa.sineci.dev@gmail.com](mailto:mustafa.sineci.dev@gmail.com)
