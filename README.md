@@ -7,11 +7,13 @@ I work across the whole product: web apps, mobile apps and the servers behind th
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/spacer.svg" width="400" height="1" alt="">
       <h3>Web</h3>
       <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind" height="48" alt=""><br>
       React, Next.js, TypeScript, Tailwind CSS
     </td>
     <td width="50%" valign="top">
+      <img src="assets/spacer.svg" width="400" height="1" alt="">
       <h3>Mobile</h3>
       <img src="https://skillicons.dev/icons?i=react" height="48" alt=""> <img src="assets/expo.svg" height="48" alt=""><br>
       React Native, Expo
