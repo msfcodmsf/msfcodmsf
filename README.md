@@ -1,25 +1,53 @@
-# Hi, I'm Mustafa Sineci 👋
+<img src="assets/banner.svg" width="100%" alt="Mustafa Sineci, full stack web and mobile developer who also builds games">
 
-**Full stack web & mobile developer.** I also build games with Unity and Unreal Engine.
+I work across the whole product: web apps, mobile apps and the servers behind them. Most of my work is for clients and lives in private repositories, so what you see here is only a small part of it.
 
-I work across the whole product: web apps, mobile apps and the servers behind them.
-Most of my work is for clients and lives in private repositories, so what you see here is only a small part of it.
+## What I build with
 
-## Tech
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Web</h3>
+      <img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind" height="48" alt=""><br>
+      React, Next.js, TypeScript, Tailwind CSS
+    </td>
+    <td width="50%" valign="top">
+      <h3>Mobile</h3>
+      <img src="https://skillicons.dev/icons?i=react" height="48" alt=""> <img src="assets/expo.svg" height="48" alt=""><br>
+      React Native, Expo
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend</h3>
+      <img src="https://skillicons.dev/icons?i=nodejs,go,mongodb,sqlite" height="48" alt=""><br>
+      Node.js, Go, MongoDB, SQLite
+    </td>
+    <td width="50%" valign="top">
+      <h3>Games</h3>
+      <img src="https://skillicons.dev/icons?i=unity,unreal" height="48" alt=""><br>
+      Unity, Unreal Engine
+    </td>
+  </tr>
+</table>
 
-| Area | Tools |
-| --- | --- |
-| **Web** | React, Next.js, TypeScript, Tailwind CSS |
-| **Mobile** | React Native, Expo |
-| **Backend** | Node.js, Go, MongoDB, SQLite |
-| **Games** | Unity, Unreal Engine |
-| **Workflow** | Git, GitHub, Figma |
+I also use Git, GitHub and Figma.
 
-## Public work
+## Public projects
 
-- **[Form-Project](https://github.com/msfcodmsf/Form-Project)**: a forum app in Go and SQLite, with posts, comments, likes and Google/GitHub sign-in.
-- **[My_Projects](https://github.com/msfcodmsf/My_Projects)**: a collection of my Go and Java projects.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/msfcodmsf/Form-Project">Form-Project</a></h3>
+      A forum app in Go and SQLite, with posts, comments, likes and Google/GitHub sign-in.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/msfcodmsf/My_Projects">My_Projects</a></h3>
+      A collection of my Go and Java projects.
+    </td>
+  </tr>
+</table>
 
-## Contact
+## Get in touch
 
-[mustafa.sineci.dev@gmail.com](mailto:mustafa.sineci.dev@gmail.com)
+Have a web, mobile or game project in mind? Write to me at **[mustafa.sineci.dev@gmail.com](mailto:mustafa.sineci.dev@gmail.com)**.
