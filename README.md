@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Mustafa Sineci, full stack web and mobile developer who also builds games">
+<img src="assets/banner.svg" width="100%" alt="Mustafa Sineci, full stack web, mobile and game developer">
 
 I work across the whole product: web apps, mobile apps and the servers behind them. Most of my work is for clients and lives in private repositories, so what you see here is only a small part of it.
 
